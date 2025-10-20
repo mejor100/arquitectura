@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX Architects - Diseño Arquitectónico Contemporáneo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">APEX</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-wrapper">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">▲</span>
+                <span class="logo-text">APEX</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#projects" class="nav-link">Proyectos</a></li>
+                <li><a href="#services" class="nav-link">Servicios</a></li>
+                <li><a href="#process" class="nav-link">Proceso</a></li>
+                <li><a href="#team" class="nav-link">Equipo</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-modern-building-4309-large.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-subtitle" data-aos="fade-up">Arquitectura Contemporánea</span>
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                    DISEÑAMOS<br>
+                    <span class="highlight">ESPACIOS</span><br>
+                    EXTRAORDINARIOS
+                </h1>
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="400">
+                    Transformamos visiones en realidades arquitectónicas que inspiran y perduran
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+                    <a href="#projects" class="btn btn-primary">Ver Proyectos</a>
+                    <a href="#contact" class="btn btn-outline">Consultoría Gratis</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-down">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="150">0</div>
+                    <div class="stat-label">Proyectos Completados</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="25">0</div>
+                    <div class="stat-label">Años de Experiencia</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="40">0</div>
+                    <div class="stat-label">Premios Internacionales</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="98">0</div>
+                    <div class="stat-label">Clientes Satisfechos</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Project -->
+    <section class="featured-project">
+        <div class="container-fluid">
+            <div class="featured-grid">
+                <div class="featured-image">
+                    <div class="image-comparison">
+                        <div class="comparison-container">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80" alt="Antes" class="before-image">
+                            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80" alt="Después" class="after-image">
+                            <div class="comparison-slider" id="comparisonSlider">
+                                <div class="slider-button">
+                                    <i class="fas fa-arrows-alt-h"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comparison-labels">
+                            <span class="label-before">ANTES</span>
+                            <span class="label-after">DESPUÉS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="featured-content">
+                    <span class="featured-tag">Proyecto Destacado</span>
+                    <h2 class="featured-title">Villa Moderna Minimalista</h2>
+                    <p class="featured-description">
+                        Una residencia contemporánea que fusiona elegancia minimalista con funcionalidad excepcional. 
+                        Este proyecto ganador de premios redefine el concepto de vida moderna a través de líneas limpias, 
+                        espacios abiertos y una integración perfecta con el entorno natural.
+                    </p>
+                    <div class="featured-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="detail-label">Ubicación</span>
+                                <span class="detail-value">Los Ángeles, CA</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <span class="detail-label">Año</span>
+                                <span class="detail-value">2023</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-ruler-combined"></i>
+                            <div>
+                                <span class="detail-label">Área</span>
+                                <span class="detail-value">450 m²</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#projects" class="btn btn-primary">Ver Más Proyectos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestro Trabajo</span>
+                <h2 class="section-title">Proyectos Destacados</h2>
+                <p class="section-description">
+                    Cada proyecto es único y refleja nuestra dedicación a la excelencia arquitectónica
+                </p>
+            </div>
+
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="residential">Residencial</button>
+                <button class="filter-btn" data-filter="commercial">Comercial</button>
+                <button class="filter-btn" data-filter="interior">Interiores</button>
+                <button class="filter-btn" data-filter="renovation">Renovación</button>
+            </div>
+
+            <div class="projects-masonry" id="projectsGrid">
+                <!-- Residential 1 -->
+                <div class="project-card" data-category="residential">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Casa Moderna">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-category">Residencial</span>
+                                <h3>Casa Moderna del Valle</h3>
+                                <p>Diseño contemporáneo · 320 m²</p>
+                            </div>
+                            <button class="project-btn" onclick="openProjectModal(0)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Commercial 1 -->
+                <div class="project-card tall" data-category="commercial">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80" alt="Edificio Corporativo">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-category">Comercial</span>
+                                <h3>Torre Corporativa Central</h3>
+                                <p>Edificio de oficinas · 15 pisos</p>
+                            </div>
+                            <button class="project-btn" onclick="openProjectModal(1)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interior 1 -->
+                <div class="project-card" data-category="interior">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&q=80" alt="Interior Minimalista">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-category">Interiores</span>
+                                <h3>Loft Minimalista</h3>
+                                <p>Diseño de interiores · 180 m²</p>
+                            </div>
+                            <button class="project-btn" onclick="openProjectModal(2)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Residential 2 -->
+                <div class="project-card wide" data-category="residential">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80" alt="Villa de Lujo">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-category">Residencial</span>
+                                <h3>Villa de Lujo Costera</h3>
+                                <p>Residencia premium · 550 m²</p>
+                            </div>
+                            <button class="project-btn" onclick="openProjectModal(3)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Renovation 1 -->
+                <div class="project-card" data-category="renovation">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=800&q=80" alt="Renovación">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-category">Renovación</span>
+                                <h3>Renovación Histórica</h3>
+                                <p>Restauración moderna · 280 m²</p>
+                            </div>
+                            <button class="project-btn" onclick="openProjectModal(4)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Commercial 2 -->
+                <div class="project-card" data-category="commercial">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80" alt="Oficina Moderna">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-category">Comercial</span>
+                                <h3>Oficinas Tech Hub</h3>
+                                <p>Espacio colaborativo · 800 m²</p>
+                            </div>
+                            <button class="project-btn" onclick="openProjectModal(5)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interior 2 -->
+                <div class="project-card tall" data-category="interior">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=800&q=80" alt="Interior Elegante">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-category">Interiores</span>
+                                <h3>Penthouse Elegante</h3>
+                                <p>Interiorismo de lujo · 240 m²</p>
+                            </div>
+                            <button class="project-btn" onclick="openProjectModal(6)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Residential 3 -->
+                <div class="project-card" data-category="residential">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80" alt="Casa Suburbana">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-category">Residencial</span>
+                                <h3>Casa Suburbana</h3>
+                                <p>Diseño familiar · 380 m²</p>
+                            </div>
+                            <button class="project-btn" onclick="openProjectModal(7)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Lo Que Hacemos</span>
+                <h2 class="section-title">Nuestros Servicios</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>Diseño Arquitectónico</h3>
+                    <p>Creamos diseños innovadores que equilibran estética, funcionalidad y sostenibilidad para cada proyecto único.</p>
+                    <ul class="service-list">
+                        <li>Diseño conceptual</li>
+                        <li>Planos arquitectónicos</li>
+                        <li>Renders 3D fotorrealistas</li>
+                        <li>Modelado BIM</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Diseño de Interiores</h3>
+                    <p>Transformamos espacios interiores en ambientes funcionales y estéticamente impresionantes.</p>
+                    <ul class="service-list">
+                        <li>Distribución espacial</li>
+                        <li>Selección de materiales</li>
+                        <li>Mobiliario custom</li>
+                        <li>Iluminación arquitectónica</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>Gestión de Proyectos</h3>
+                    <p>Supervisamos cada fase del proyecto asegurando calidad, tiempo y presupuesto.</p>
+                    <ul class="service-list">
+                        <li>Planificación completa</li>
+                        <li>Supervisión de obra</li>
+                        <li>Control de calidad</li>
+                        <li>Coordinación de contratistas</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3>Renovación y Restauración</h3>
+                    <p>Renovamos espacios existentes preservando su esencia mientras los modernizamos.</p>
+                    <ul class="service-list">
+                        <li>Evaluación estructural</li>
+                        <li>Diseño de renovación</li>
+                        <li>Restauración histórica</li>
+                        <li>Modernización sostenible</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Timeline -->
+    <section class="process-section" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Cómo Trabajamos</span>
+                <h2 class="section-title">Nuestro Proceso</h2>
+                <p class="section-description">
+                    Un enfoque meticuloso que garantiza resultados excepcionales en cada etapa
+                </p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-number">01</div>
+                    <div class="timeline-content">
+                        <h3>Consulta Inicial</h3>
+                        <p>Nos reunimos para comprender tu visión, necesidades y presupuesto. Analizamos el sitio y las posibilidades del proyecto.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-number">02</div>
+                    <div class="timeline-content">
+                        <h3>Concepto y Diseño</h3>
+                        <p>Desarrollamos propuestas conceptuales con sketches, renders 3D y presentaciones detalladas de tu proyecto.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-number">03</div>
+                    <div class="timeline-content">
+                        <h3>Desarrollo de Proyecto</h3>
+                        <p>Refinamos el diseño, creamos planos técnicos detallados y seleccionamos materiales específicos.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-number">04</div>
+                    <div class="timeline-content">
+                        <h3>Documentación</h3>
+                        <p>Preparamos todos los documentos necesarios para permisos y construcción, incluyendo especificaciones técnicas.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-number">05</div>
+                    <div class="timeline-content">
+                        <h3>Construcción</h3>
+                        <p>Supervisamos la construcción, coordinamos con contratistas y aseguramos que todo se ejecute según el plan.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-number">06</div>
+                    <div class="timeline-content">
+                        <h3>Entrega Final</h3>
+                        <p>Realizamos inspecciones finales, ajustes de detalle y entregamos tu proyecto completamente terminado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Conoce al Equipo</span>
+                <h2 class="section-title">Arquitectos Expertos</h2>
+                <p class="section-description">
+                    Un equipo multidisciplinario de profesionales apasionados por la arquitectura
+                </p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card" data-aos="zoom-in">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/400?img=12" alt="Arquitecto">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Ricardo Mendoza</h3>
+                        <span>Arquitecto Principal</span>
+                        <p>Maestría en Arquitectura Sostenible · 20 años de experiencia</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/400?img=5" alt="Arquitecta">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Sofía Vargas</h3>
+                        <span>Directora de Diseño</span>
+                        <p>Especialista en Diseño de Interiores · 15 años de experiencia</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/400?img=33" alt="Arquitecto">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Carlos Ruiz</h3>
+                        <span>Jefe de Proyectos</span>
+                        <p>Gestión de Proyectos Arquitectónicos · 12 años de experiencia</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/400?img=20" alt="Arquitecta">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Ana Torres</h3>
+                        <span>Arquitecta Senior</span>
+                        <p>Especialista en Arquitectura Comercial · 18 años de experiencia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-tag">Hablemos</span>
+                    <h2>Comencemos Tu Proyecto</h2>
+                    <p>¿Tienes un proyecto en mente? Nos encantaría escuchar tus ideas y ayudarte a hacerlas realidad.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Oficina</h4>
+                                <p>123 Av. Arquitectura, Piso 15<br>Ciudad de México, CDMX 01000</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>+52 (55) 1234-5678<br>Lun - Vie: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>contacto@apexarchitects.com<br>info@apexarchitects.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" required>
+                                <label for="name">Nombre Completo *</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" required>
+                                <label for="email">Email *</label>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" id="phone" required>
+                                <label for="phone">Teléfono *</label>
+                            </div>
+                            <div class="form-group">
+                                <select id="service" required>
+                                    <option value="">Selecciona un servicio</option>
+                                    <option value="arquitectura">Diseño Arquitectónico</option>
+                                    <option value="interiores">Diseño de Interiores</option>
+                                    <option value="gestion">Gestión de Proyectos</option>
+                                    <option value="renovacion">Renovación</option>
+                                    <option value="consultoria">Consultoría</option>
+                                </select>
+                                <label for="service">Servicio de Interés *</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" rows="5" required></textarea>
+                            <label for="message">Cuéntanos sobre tu proyecto *</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Enviar Consulta</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">▲</span>
+                        <span class="logo-text">APEX</span>
+                    </div>
+                    <p>Creando espacios arquitectónicos excepcionales que inspiran y transforman la manera en que vivimos y trabajamos.</p>
+                    <div class="footer-certifications">
+                        <img src="https://via.placeholder.com/60x60/333/fff?text=AIA" alt="AIA">
+                        <img src="https://via.placeholder.com/60x60/333/fff?text=LEED" alt="LEED">
+                        <img src="https://via.placeholder.com/60x60/333/fff?text=ISO" alt="ISO">
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#projects">Proyectos</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#process">Proceso</a></li>
+                        <li><a href="#team">Equipo</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#services">Diseño Arquitectónico</a></li>
+                        <li><a href="#services">Diseño de Interiores</a></li>
+                        <li><a href="#services">Gestión de Proyectos</a></li>
+                        <li><a href="#services">Renovación</a></li>
+                        <li><a href="#contact">Consultoría Gratis</a></li>
+                    </ul>
+                </div>
+                    <div class="footer-col">
+                        <h4>Horario</h4>
+                        <p>Estamos disponibles para consultas:</p>
+                        <ul style="list-style: none; padding: 0; margin: 1rem 0 0 0;">
+                            <li style="margin-bottom: 0.5rem; color: rgba(255,255,255,0.7);">Lunes - Viernes: 9:00 - 18:00</li>
+                            <li style="margin-bottom: 0.5rem; color: rgba(255,255,255,0.7);">Sábado: 10:00 - 14:00</li>
+                            <li style="color: rgba(255,255,255,0.7);">Domingo: Cerrado</li>
+                        </ul>
+                    </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 APEX Architects. Todos los derechos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Privacidad</a>
+                    <a href="#">Términos</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-overlay" onclick="closeProjectModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <div class="modal-gallery">
+                    <img src="" alt="" id="modalImage">
+                </div>
+                <div class="modal-info">
+                    <span class="modal-category" id="modalCategory"></span>
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalDescription"></p>
+                    <div class="modal-details">
+                        <div class="modal-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span id="modalLocation"></span>
+                        </div>
+                        <div class="modal-detail">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span id="modalYear"></span>
+                        </div>
+                        <div class="modal-detail">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span id="modalArea"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Toast -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span>¡Mensaje enviado! Te contactaremos pronto.</span>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
